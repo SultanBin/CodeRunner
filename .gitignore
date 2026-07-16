@@ -27,7 +27,6 @@ ui_*.h
 *.exe
 
 # IDE files
-.vscode/
 .idea/
 *.pro.user
 *.creator
@@ -47,3 +46,5 @@ test_*
 bin/
 obj/
 *.out
+config.bat
+node_modules
